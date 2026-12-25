@@ -2,7 +2,7 @@
 
 Automated YouTube Shorts idea and approval pipeline for a horror channel.
 
-<img width="996" height="742" alt="image" src="https://github.com/user-attachments/assets/fd42b016-af71-4802-a334-d20de9796410" />
+<img width="912" height="718" alt="image" src="https://github.com/user-attachments/assets/5c4a1b6d-d397-4563-a4d3-8eaa168fb67e" />
 
 ## Note:
 The Veo video generation step uses an HTTP Request node placed in parallel after approval and left disconnected in the demo—this avoids paid API billing during testing and keeps the Sheets status update decoupled from video generation.
